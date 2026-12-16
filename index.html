@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>ท่าพระ — กลางดึกที่ท่าพระ</title>
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:'Sarabun','Noto Sans Thai',sans-serif;color:#eee;user-select:none;-webkit-user-select:none;touch-action:none}
+#S{position:absolute;width:756px;height:1344px;transform-origin:0 0;overflow:hidden;background:#000}
+#S img,#S video{position:absolute;left:0;top:0;width:756px;height:1344px}
+.rm{position:absolute;inset:0;opacity:0;pointer-events:none}.rm.on{opacity:1}
+#vg{position:absolute;inset:0;background:radial-gradient(transparent 45%,#000d 100%);pointer-events:none}
+#fx{position:absolute;inset:0;pointer-events:none;opacity:0;background:repeating-linear-gradient(0deg,#fff4 0 3px,#0006 3px 6px)}#fx.st{animation:st .35s}
+@keyframes st{0%,60%{opacity:.8}100%{opacity:0}}
+#hud{position:absolute;top:0;left:0;right:0;padding:22px 28px;font-size:40px;display:flex;justify-content:space-between;text-shadow:0 0 6px #000;pointer-events:none}
+#clk{font-weight:700;color:#fff}#cam{font-size:30px;color:#f66}#dots{font-size:34px;color:#e33;letter-spacing:4px}#dots small{display:block;font-size:20px;color:#ccc;letter-spacing:0}
+#wn{position:absolute;top:150px;left:0;right:0;text-align:center;font-size:38px;color:#ff4b4b;font-weight:700;text-shadow:0 0 12px #f00;opacity:0;pointer-events:none}#wn.s{animation:fo 5s forwards}
+@keyframes fo{0%{opacity:1}60%{opacity:1}100%{opacity:0}}
+#ts{position:absolute;top:620px;left:0;right:0;text-align:center;font-size:56px;font-weight:700;opacity:0;pointer-events:none;text-shadow:0 0 10px #000}#ts.s{animation:fo 1.6s forwards}
+#bar{position:absolute;bottom:26px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:22px}
+#cb{display:flex;gap:16px}button{font:inherit;font-size:32px;padding:14px 26px;background:#111c;color:#eee;border:2px solid #888;border-radius:12px;cursor:pointer}
+#cb button.on{background:#a22;border-color:#f66}
+#hg{position:absolute;width:100px;height:100px;border-radius:50%;display:none;pointer-events:none;background:conic-gradient(#e33 var(--p,0deg),#fff3 0);-webkit-mask:radial-gradient(circle,transparent 34px,#000 36px);mask:radial-gradient(circle,transparent 34px,#000 36px)}
+#tvh{position:absolute;display:none;border:4px dashed #ff5;color:#ff5;font-size:28px;text-align:center;box-sizing:border-box;animation:bl 1s infinite;cursor:pointer;padding-top:10px}@keyframes bl{50%{opacity:.3}}
+#mg,#sc{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:#000d;text-align:center}
+.bx{padding:30px;max-width:620px}.bx h1{font-size:150px;margin:0;color:#c11;text-shadow:0 0 30px #f00}.bx h2{font-size:64px;margin:0 0 20px;color:#f55}.bx h3{font-size:42px;margin:0 0 30px;font-weight:400}.bx p{font-size:30px;line-height:1.5}.bx button{display:block;width:100%;margin:14px 0}
+#mb{background:#111;border:3px solid #888;border-radius:16px;padding:26px;width:600px;font-size:30px}#mc{min-height:420px;position:relative}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}.g button{font-size:56px;padding:34px}
+.br{position:relative;height:50px;background:#333;margin:20px 0}.br i{position:absolute;top:0;bottom:0}
+#zb{display:none;object-fit:contain;animation:sh .08s infinite;z-index:9;background:#000}@keyframes sh{0%{transform:translate(-14px,8px) scale(1.05)}50%{transform:translate(14px,-8px) scale(1.12)}100%{transform:translate(-8px,-14px) scale(1.05)}}
+</style></head><body><div id=S>
+<div id=W></div><div id=vg></div><div id=fx></div>
+<div id=hud><div><div id=clk></div><div id=cam></div></div><div id=dots></div></div>
+<div id=tvh onclick=mgOpen()>📺 ทีวีเปิดเอง<br>แตะเพื่อปิด</div><div id=wn>⚠ มีอะนอมาลี่เยอะเกินไป</div><div id=ts></div>
+<div id=bar><div id=cb></div></div><div id=hg></div>
+<div id=mg></div><div id=sc></div><img id=zb src=a/z.webp>
+</div><script>
+const HB={"back": [[[215, 810, 168, 164]], [[578, 128, 90, 90], [377, 438, 106, 90], [34, 1219, 186, 140]], [[8, 937, 204, 237]], [[347, 849, 424, 510]], [[354, 9, 112, 222]], [[157, 927, 336, 335]], [[155, 908, 365, 360]], [[148, 542, 388, 323]], [[368, 486, 317, 204], [239, 856, 90, 90]], [[505, 426, 149, 134], [48, 892, 234, 211]]], "stairs": [[[622, 959, 90, 90], [691, 993, 90, 90]], [[304, 1013, 90, 90]], [[124, 488, 97, 90], [302, 1013, 90, 90]], [[308, 550, 90, 90], [291, 565, 391, 533]], [[136, 1045, 283, 312]], [[85, 595, 597, 727]], [[109, 291, 142, 239], [122, 497, 141, 176], [49, 525, 107, 173]], [[338, 853, 90, 90], [180, 892, 246, 423], [375, 937, 90, 90]], [[380, 561, 211, 207]], [[616, 533, 155, 339], [591, 872, 90, 104]]], "kitchen": [[[67, 468, 225, 219]], [[523, 503, 248, 605]], [[632, 151, 94, 139]], [[593, 240, 178, 124], [48, 471, 257, 181]], [[644, 308, 127, 268], [-15, 562, 445, 428]], [[-15, 572, 422, 388], [160, 657, 90, 90], [302, 700, 90, 90], [144, 864, 138, 135], [107, 925, 90, 90]]]},M={"back": {"n": 10, "ghost": [0, 0, 0, 0, 1, 0, 0, 0, 0, 0], "conf": [[5, 6, 8, 9], [], [5, 6, 9], [5, 6], [], [0, 2, 3, 6, 9], [0, 2, 3, 5, 9], [8], [0, 7, 9], [0, 2, 5, 6, 8]]}, "stairs": {"n": 10, "ghost": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0], "conf": [[], [2, 4, 5, 7], [1, 4, 5, 6, 7], [5, 7, 8, 9], [1, 2, 5, 7], [1, 2, 3, 4, 7, 8, 9], [2], [1, 2, 3, 4, 5], [3, 5], [3, 5]]}, "kitchen": {"n": 6, "ghost": [0, 0, 0, 0, 0, 0], "conf": [[3, 4, 5], [], [3], [0, 2, 4, 5], [0, 3, 5], [0, 3, 4]]}, "tv": {"m": "matrix3d(0.987500,0.000000,0.000000,0.000000,0.000000,0.929167,0.000000,0.000000,0.000000,0.000000,1.000000,0.000000,319.000000,348.000000,0.000000,1.000000)", "box": [259, 288, 437, 344]}, "vids": 8},RS=['back','stairs','kitchen'],NM={back:'หลังบ้าน',stairs:'บันได',kitchen:'ห้องครัว'},MAXW=3,LIM=5,DUR=900;
+const $=i=>document.getElementById(i),R=(a,b)=>a+Math.random()*(b-a),au=(n,v)=>{const a=new Audio('a/'+n+'.mp3');a.volume=v;a.play().catch(()=>{});return a};
+let cur,act,t,ok,bad,stk,run,jsOn=1,tvOn,tvT,ntv,nx,nw,nc,lc,iv,last,tv;
+const amb=new Audio('a/amb.mp3');amb.loop=true;
+function fit(){const k=Math.min(innerWidth/756,innerHeight/1344);S.style.transform=`scale(${k})`;S.style.left=(innerWidth-756*k)/2+'px';S.style.top=(innerHeight-1344*k)/2+'px'}fit();onresize=fit;
+RS.forEach((r,n)=>{const d=document.createElement('div');d.className='rm';d.id='r_'+r;let h=`<img src=a/${r}.jpg>`;
+ if(r=='kitchen'){const b=M.tv.box;h+=`<video id=tv loop playsinline style="width:320px;height:240px;transform-origin:0 0;transform:${M.tv.m};display:none;object-fit:cover"></video><img src=a/tv.webp style="left:${b[0]}px;top:${b[1]}px;width:${b[2]}px;height:${b[3]}px">`}
+ for(let i=0;i<M[r].n;i++)h+=`<img id=o_${r}${i} src=a/${r}${i}.webp style=display:none>`;d.innerHTML=h;W.appendChild(d);
+ const b=document.createElement('button');b.id='b_'+r;b.textContent=`CAM${n+1} ${NM[r]}`;b.onclick=()=>go(r);cb.appendChild(b)});
+tv=$('tv');const tb=M.tv.box;Object.assign(tvh.style,{left:tb[0]+'px',top:tb[1]+'px',width:tb[2]+'px',height:tb[3]+'px'});
+function go(r){if(!run)return;cur=r;RS.forEach(x=>{$('r_'+x).classList.toggle('on',x==r);$('b_'+x).classList.toggle('on',x==r)});cam.textContent='● REC '+NM[r];fx.classList.remove('st');void fx.offsetWidth;fx.classList.add('st');tvh.style.display=tvOn&&r=='kitchen'?'block':'none'}
+const cnt=()=>RS.reduce((s,r)=>s+act[r].size,0)+(tvOn&&tvT>40?1:0);
+function msg(s,c){ts.textContent=s;ts.style.color=c;ts.classList.remove('s');void ts.offsetWidth;ts.classList.add('s')}
+function drawD(){$('dots').innerHTML='●'.repeat(Math.min(stk,MAXW))+'○'.repeat(Math.max(MAXW-stk,0))+'<small>รายงานผิดติดกัน</small>'}
+function spawn(){const c=[];RS.filter(r=>r!=cur).forEach(r=>{for(let i=0;i<M[r].n;i++)if(!act[r].has(i)&&![...act[r]].some(j=>M[r].conf[i].includes(j)))c.push([r,i])});if(!c.length)return;const[r,i]=c[R(0,c.length)|0];act[r].add(i);$('o_'+r+i).style.display='block';if(M[r].ghost[i])au('js',.4)}
+function report(x,y){const a=act[cur],h=[...a].find(i=>HB[cur][i].some(q=>x>=q[0]&&x<=q[0]+q[2]&&y>=q[1]&&y<=q[1]+q[3]));if(h!==undefined){a.delete(h);$('o_'+cur+h).style.display='none';ok++;stk=0;msg('✓ รายงานถูกต้อง','#6f6')}else{bad++;stk++;msg('✗ รายงานผิด','#f55');if(stk>MAXW){drawD();return end('streak')}}drawD()}
+function tvStart(){tv.src='a/v'+(R(0,M.vids)|0)+'.mp4';tv.muted=false;tv.volume=.7;tv.play().catch(()=>{tv.muted=true;tv.play()});tv.style.display='block';tvOn=1;tvT=0;tvh.style.display=cur=='kitchen'?'block':'none'}
+function tvOff(){tv.pause();tv.style.display='none';tvOn=0;ntv=R(70,130);tvh.style.display='none'}
+function tick(dt){t+=dt;const m=t/DUR*360,h=m/60|0,mm=m%60|0;clk.textContent=`${h?h:12}:${mm<10?'0':''}${mm} AM`;if(t>=DUR)return end('win');
+ if((nx-=dt)<=0){spawn();nx=R(20,38)*(1-.35*t/DUR)}
+ if(tvOn)tvT+=dt;else if((ntv-=dt)<=0)tvStart();
+ if((nw-=dt)<=0){au('wolf',.55);nw=R(40,90)}if((nc-=dt)<=0){au('car',.5);nc=R(30,70)}
+ const c=cnt();if(c>lc&&c>=3&&c<LIM){wn.classList.remove('s');void wn.offsetWidth;wn.classList.add('s')}lc=c;if(c>=LIM)end('lose')}
+function end(k){if(!run)return;run=0;clearInterval(iv);amb.pause();tvOff();mg.style.display='none';hu();
+ const f=()=>{const ms=RS.filter(r=>act[r].size).map(r=>NM[r]+(r=='kitchen'&&tvT>40&&tvOn?' (ทีวี)':''));if(tvOn&&tvT>40&&!act.kitchen.size)ms.push('ห้องครัว (ทีวี)');
+  const miss=ms.length?`<p>ห้องที่พลาด: <b style=color:#f66>${ms.join(', ')}</b></p>`:'';
+  const bt='<button onclick=start()>เล่นอีกครั้ง</button><button onclick=menu()>ย้อนกลับ</button>';
+  sc.innerHTML=k=='win'?`<div class=bx><h2 style=color:#7f7>คุณชนะแล้ว!</h2><h3>06:00 AM — เช้าแล้ว รอดจนได้</h3><p>รายงานถูก <b>${ok}</b> ครั้ง<br>รายงานผิด <b>${bad}</b> ครั้ง</p>${bt}</div>`:
+  `<div class=bx><h2>คุณแพ้แล้ว</h2><h3>${k=='streak'?'รายงานผิดติดกันเกินไป':'มีอะนอมาลี่เยอะเกินไป'}</h3><p>หยุดเล่นเกมแล้วไปทำความสะอาดบ้านไอสัส</p>${miss}<p>รายงานถูก ${ok} / ผิด ${bad}</p>${bt}</div>`;sc.style.display='flex'};
+ if(k=='lose'&&jsOn){zb.style.display='block';au('js',1);setTimeout(()=>{zb.style.display='none';f()},2200)}else f()}
+function menu(){run=0;amb.pause();sc.innerHTML=`<div class=bx><h1>ท่าพระ</h1><h3>กลางดึกที่ท่าพระ</h3><p>รอดให้ถึงเช้า เที่ยงคืน–6 โมง (15 นาที)<br>เห็นอะไรผิดปกติ เอาเมาส์ (หรือนิ้ว) ชี้ที่จุดนั้นแล้วกดค้างไว้<br>รายงานผิดติดกันเกิน ${MAXW} ครั้ง หรือปล่อยให้ผิดปกติเต็ม ${LIM} จุด = แพ้</p><button onclick=start()>เริ่มเล่น</button><button id=jb onclick=tj()></button></div>`;tj(1);sc.style.display='flex'}
+function tj(s){if(!s)jsOn=!jsOn;$('jb').textContent=jsOn?'ปิดจั้มสแกร์':'จั้มสแกร์ปิดอยู่ (กดเพื่อเปิด)'}
+function start(){sc.style.display='none';act={};RS.forEach(r=>{act[r]=new Set();for(let i=0;i<M[r].n;i++)$('o_'+r+i).style.display='none'});tvOff();t=ok=bad=stk=lc=0;ntv=R(60,100);nx=12;nw=R(30,60);nc=R(15,40);run=1;go('back');drawD();clk.textContent='12:00 AM';amb.currentTime=0;amb.volume=.5;amb.play().catch(()=>{});last=performance.now();iv=setInterval(()=>{const n=performance.now();tick(Math.min((n-last)/1000,.5));last=n},250)}
+let hx,hy,hp=0,hr;
+function pt(e){const r=S.getBoundingClientRect(),k=r.width/756;return[(e.clientX-r.left)/k,(e.clientY-r.top)/k]}
+function hd(e){if(!run||hp||e.target.closest('button,#tvh,#mg,#sc'))return;[hx,hy]=pt(e);hp=performance.now();hg.style.cssText=`display:block;left:${hx-50}px;top:${hy-50}px`;(function f(){const p=(performance.now()-hp)/1200;hg.style.setProperty('--p',Math.min(p,1)*360+'deg');if(p>=1){hu();report(hx,hy)}else if(hp)hr=requestAnimationFrame(f)})()}
+function hu(){hp=0;cancelAnimationFrame(hr);hg.style.display='none'}
+S.onpointerdown=hd;S.onpointermove=e=>{if(hp){[hx,hy]=pt(e);hg.style.left=hx-50+'px';hg.style.top=hy-50+'px'}};S.onpointerup=S.onpointerleave=S.onpointercancel=hu;
+onkeydown=e=>{if('123'.includes(e.key)&&e.key)go(RS[e.key-1])};
+function mgOpen(){if(!run)return;mg.style.display='flex';mg.innerHTML='<div id=mb><b>📺 ปิดทีวี</b><div id=mc></div><button onclick=mgClose()>ออก</button></div>';[tune,seq,chase][R(0,3)|0]($('mc'))}
+function mgClose(){mg.style.display='none'}
+function mgWin(){tvOff();mgClose();msg('ปิดทีวีแล้ว','#6f6')}
+function tune(c){const g=R(15,85)|0;c.innerHTML=`<p>หมุนจูนหาสัญญาณ แล้วค้างไว้ให้ชัด</p><div class=br><i style="left:${g-5}%;width:10%;background:#2a2"></i><i id=pt style="width:6px;background:#fff;left:0"></i></div><input id=rg type=range min=0 max=100 value=0 style=width:100%;height:60px><p id=sg></p>`;let h=0;const id=setInterval(()=>{if(!$('rg'))return clearInterval(id);const v=+rg.value,d=Math.abs(v-g);pt.style.left=v+'%';sg.textContent='สัญญาณ '+Math.max(0,100-d*3|0)+'%';if(d<=5)h+=.1;else h=0;if(h>=1.5){clearInterval(id);mgWin()}},100)}
+function seq(c){let n=1,a=[1,2,3,4,5,6].sort(()=>Math.random()-.5);c.innerHTML='<p>กดเลข 1 → 6 ตามลำดับ</p><div class=g>'+a.map(x=>`<button>${x}</button>`).join('')+'</div>';const bs=[...c.querySelectorAll('button')];bs.forEach(b=>b.onclick=()=>{if(+b.textContent==n){b.style.opacity=.2;if(++n>6)mgWin()}else{n=1;bs.forEach(x=>x.style.opacity=1)}})}
+function chase(c){let n=0;c.innerHTML='<p>กดปุ่ม "ปิด" ให้ครบ 6 ครั้ง (มันหนี!) <b id=cn>0</b>/6</p><button id=ch style="position:absolute;left:200px;top:140px;font-size:44px">ปิด</button>';ch.onclick=()=>{cn.textContent=++n;if(n>=6)return mgWin();ch.style.left=R(0,440)+'px';ch.style.top=R(90,340)+'px'}}
+menu();
+</script></body></html>
